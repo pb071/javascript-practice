@@ -1,0 +1,2 @@
+# javascript-practice
+for placement
